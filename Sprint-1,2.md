@@ -18,7 +18,7 @@ naming is something like that `views/home-page`.
   * https://www.atlassian.com/git/tutorials/using-branches/git-checkout
 
 ## resources
-try finish those resources along with doing your issue (it's not a mandatory to finish all)
+try finish those resources along with doing your issue (it's not mandatory to finish all but would be much better)
 they are just to put a step to get working with nodejs and reactjs
 
 * [full stack vs front end vs back end](https://blog.udacity.com/2014/12/front-end-vs-back-end-vs-full-stack-web-developers.html)
