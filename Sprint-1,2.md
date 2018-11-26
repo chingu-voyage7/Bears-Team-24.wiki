@@ -12,6 +12,9 @@ naming is something like that `views/home-page`.
 * I want you after you to push your branch remotely after every day you worked on the issue
 * try to commit for every separated component in the page and try to make commits readable
 * once you finish the view make a `pull request` with your branch to branch `develop`
+* ```important``` for now we will be working in backend folder
+so make your view html file in `/backend/views/` and `css` and `images` files are in `/backend/assets`
+* once we finish the API and start working with react we will migrate the view to `/frontend` and enhance this structure, it's a started one
 * here are some good resources to refresh git especially branching
   * http://rogerdudler.github.io/git-guide/
   * https://www.atlassian.com/git/tutorials/using-branches
